@@ -1,0 +1,8 @@
+transformers>=4.35.0
+datasets>=2.13.0
+accelerate>=0.22.0
+peft>=0.4.0
+bitsandbytes>=0.40.0  # optional (for 8-bit training)
+tokenizers>=0.13.0
+torch>=2.0.0
+sentencepiece
